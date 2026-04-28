@@ -69,14 +69,16 @@ export function LiquidationPanel() {
           </div>
         )}
 
-        <Button
-          onClick={onLiquidate}
-          disabled={!liquidatable || pending}
-          className="w-full h-12 bg-danger/15 text-danger border border-danger/40 hover:bg-danger/25 disabled:opacity-40 font-semibold"
-        >
-          {pending ? <Loader2 className="h-4 w-4 mr-2 animate-spin" /> : <Skull className="h-4 w-4 mr-2" />}
-          {liquidatable ? "Liquidate (5% bonus)" : "Not liquidatable"}
-        </Button>
+        {stats && (
+          <Button
+            onClick={onLiquidate}
+            disabled={!liquidatable || pending}
+            className="w-full h-12 bg-danger/15 text-danger border border-danger/40 hover:bg-danger/25 disabled:opacity-40 font-semibold"
+          >
+            {pending ? <Loader2 className="h-4 w-4 mr-2 animate-spin" /> : <Skull className="h-4 w-4 mr-2" />}
+            {liquidatable ? "Liquidate (5% bonus)" : "Not liquidatable"}
+          </Button>
+        )}
       </div>
     </div>
   );
