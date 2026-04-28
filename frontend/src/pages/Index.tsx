@@ -4,7 +4,6 @@ import { Hero } from "@/components/Hero";
 import { WrongNetworkOverlay } from "@/components/WrongNetworkOverlay";
 import { PoolStatsCard, PositionCard } from "@/components/StatsCards";
 import { ActionPanel } from "@/components/ActionPanel";
-import { LiquidationPanel } from "@/components/LiquidationPanel";
 
 const Index = () => {
   const { isConnected } = useAccount();
@@ -27,7 +26,6 @@ const Index = () => {
             <div className="space-y-6">
               <PoolStatsCard />
               <PositionCard />
-              <LiquidationPanel />
             </div>
             <div>
               <div className="lg:sticky lg:top-24">
