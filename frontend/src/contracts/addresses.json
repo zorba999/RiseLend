@@ -1,7 +1,0 @@
-{
-  "network": "rise_testnet",
-  "chainId": 11155931,
-  "MockUSDC": "0x53A65102aD0630e9811eFF6900e841435aAB0c33",
-  "LendingPool": "0xb235D0268758800a64a1484ABa5554d41B4cf57C",
-  "ETH_Oracle": "0x7114E2537851e727678DE5a96C8eE5d0Ca14f03D"
-}
